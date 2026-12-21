@@ -15,7 +15,7 @@
 // Subtitle — optional.
 // Subtítulo — opcional.
 #let subtitle = {
-  [plataforma de apoio ao #foreign_text[playtesting] automatizado]
+  [plataforma de apoio ao #gls("playtesting") automatizado]
 }
 
 

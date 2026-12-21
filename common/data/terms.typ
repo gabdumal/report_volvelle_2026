@@ -6,12 +6,15 @@
 // ## Definition. Definição.
 #let terms_entries = (
   (
-    key: "software",
-    short: foreign_text[software],
-  ),
-  (
     key: "api",
     short: [API],
+  ),
+  (
+    key: "software",
+    short: foreign_text[software],
+    short_capitalized: foreign_text[Software],
+    plural: foreign_text[softwares],
+    plural_capitalized: foreign_text[Softwares],
   ),
   (
     key: "dataset",
@@ -26,6 +29,20 @@
     short_capitalized: foreign_text[Benchmark],
     plural: foreign_text[benchmarks],
     plural_capitalized: foreign_text[Benchmarks],
+  ),
+  (
+    key: "feedback",
+    short: foreign_text[feedback],
+    short_capitalized: foreign_text[Feedback],
+    plural: foreign_text[feedbacks],
+    plural_capitalized: foreign_text[Feedbacks],
+  ),
+  (
+    key: "desktop",
+    short: foreign_text[desktop],
+    short_capitalized: foreign_text[Desktop],
+    plural: foreign_text[desktops],
+    plural_capitalized: foreign_text[Desktops],
   ),
 )
 

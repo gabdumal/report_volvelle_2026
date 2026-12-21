@@ -41,7 +41,7 @@ Um #gls("agente_de_jogo") baseado em #gls("ia") pode automatizar partidas sob co
 
 == Delimitação
 
-O escopo atual compreende jogos de mesa organizados em turnos e com #gls("informacao_perfeita").
+O escopo atual compreende jogos de mesa organizados em turnos e com #gls("informação_perfeita").
 
 A representação dos jogos utiliza o sistema geral Ludii, baseado em #gls("ludeme", plural: true) #cite(
   <piette:2020:ludii_ludemic_general>,
@@ -53,7 +53,7 @@ A representação dos jogos utiliza o sistema geral Ludii, baseado em #gls("lude
 
 #copy_last_heading()
 
-Jogos de #gls("informacao_imperfeita"), como jogos de cartas com mãos ocultas, estão fora desta etapa.
+Jogos de #gls("informação_imperfeita"), como jogos de cartas com mãos ocultas, estão fora desta etapa.
 
 - Sua representação envolve estruturas como mãos, baralhos, embaralhamento e distribuição de cartas #cite(
     <verlaine:2025:introducing_card_games_ludii>,
@@ -75,7 +75,9 @@ Jogos de #gls("informacao_imperfeita"), como jogos de cartas com mãos ocultas, 
 
 === Objetivo geral
 
-Desenvolver um ambiente computacional para automatizar o #gls("playtesting") de jogos de mesa baseados em turnos e de informação perfeita, apoiando a análise dos resultados obtidos.
+Desenvolver um ambiente computacional para automatizar o #gls(
+  "playtesting",
+) de jogos de mesa baseados em turnos e de informação perfeita, apoiando a análise dos resultados obtidos.
 
 #colbreak()
 

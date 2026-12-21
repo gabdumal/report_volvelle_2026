@@ -57,22 +57,23 @@
     description: [Sistema computacional que seleciona ações em um jogo a partir do estado e das informações disponibilizadas pelo ambiente.],
   ),
   (
-    key: "informacao_perfeita",
+    key: "informação_perfeita",
     short: "informação perfeita",
     custom: foreign_text[perfect information],
     description: [Propriedade de um jogo em que, a cada decisão, o jogador conhece o estado completo do jogo e o histórico relevante de ações.],
   ),
   (
-    key: "informacao_imperfeita",
+    key: "informação_imperfeita",
     short: "informação imperfeita",
     custom: foreign_text[imperfect information],
     description: [Característica de jogos em que algum jogador não observa integralmente o estado ou as informações relevantes no momento de decidir, como ocorre com cartas ocultas.],
   ),
   (
-    key: "informacao_completa",
+    key: "informação_completa",
     short: "informação completa",
     custom: foreign_text[complete information],
-    description: [Propriedade em que os participantes conhecem as características relevantes do jogo, como regras e funções de recompensa. Não implica que o estado atual seja integralmente observável.],
+    description: [Propriedade em que os participantes conhecem as características relevantes do jogo, como regras e funções de recompensa.
+      Não implica que o estado atual seja integralmente observável.],
   ),
   (
     key: "bandido_multiarmado",

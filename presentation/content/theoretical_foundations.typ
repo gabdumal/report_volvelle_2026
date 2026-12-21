@@ -41,11 +41,11 @@ A organização em turnos não determina, por si só, o nível de informação d
     align: (start, start),
 
     [*Propriedade*], [*Característica*],
-    [#gls("informacao_perfeita", capitalize: true)],
+    [#gls("informação_perfeita", capitalize: true)],
     [O jogador observa o estado relevante e o histórico de ações ao decidir.],
 
-    [#gls("informacao_imperfeita", capitalize: true)], [Parte das informações relevantes permanece oculta ao jogador.],
-    [#gls("informacao_completa", capitalize: true)],
+    [#gls("informação_imperfeita", capitalize: true)], [Parte das informações relevantes permanece oculta ao jogador.],
+    [#gls("informação_completa", capitalize: true)],
     [Os participantes conhecem a estrutura do jogo, incluindo regras e recompensas.],
   ),
 )
@@ -157,7 +157,9 @@ Agentes artificiais permitem executar partidas repetidas sob configurações con
 - Variar configurações de um mesmo jogo.
 - Registrar resultados e trajetórias de jogo.
 
-#cite_prose(<goodman:2023:case_study_aiassisted>) mostram que agentes artificiais podem complementar o #gls("playtesting") com pessoas, mas não substituem a avaliação subjetiva da experiência dos jogadores.
+#cite_prose(<goodman:2023:case_study_aiassisted>) mostram que agentes artificiais podem complementar o #gls(
+  "playtesting",
+) com pessoas, mas não substituem a avaliação subjetiva da experiência dos jogadores.
 
 #pagebreak()
 
