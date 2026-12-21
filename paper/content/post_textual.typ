@@ -2,7 +2,7 @@
 // NBR 6022:2018 5.3
 
 #import "../components.typ": *
-#import "../data/glossary.typ": glossaries_entries
+#import "../../common/data/glossary.typ": glossaries_entries
 #import "../packages.typ": (
   quati-abnt.article.components.include_acknowledgements, quati-abnt.common.components.include_annex,
   quati-abnt.common.components.include_appendix, quati-abnt.common.components.include_glossary,
@@ -25,12 +25,12 @@
 
 #counter(heading).update(0)
 
-#include_appendix(
-  title: [Quod idem licet transferre in voluptatem, ut],
-  label: <anexo:quod>,
-)[
-  #lorem(50)
-]
+// #include_appendix(
+//   title: [Quod idem licet transferre in voluptatem, ut],
+//   label: <anexo:quod>,
+// )[
+//   #lorem(50)
+// ]
 
 // ====================
 
@@ -39,12 +39,12 @@
 
 #counter(heading).update(0)
 
-#include_annex(
-  title: [Quod idem licet transferre in voluptatem, ut],
-  label: <anexo:quod>,
-)[
-  #lorem(50)
-]
+// #include_annex(
+//   title: [Quod idem licet transferre in voluptatem, ut],
+//   label: <anexo:quod>,
+// )[
+//   #lorem(50)
+// ]
 
 // ====================
 
@@ -53,7 +53,7 @@
 // NBR 6022:2018 5.3.5
 
 #include_acknowledgements[
-  Agradecemos ao Grupo de Educação Tutorial em Sistemas de Informação (GetSi) da Universidade Federal de Juiz de Fora (UFJF) por prover bolsas de apoio na graduação que possibilitaram a realização deste trabalho.
+  Agradecemos à Fundação de Amparo à pesquisa do Estado de Minas Gerais (FAPEMIG) por prover bolsas de pesquisa que possibilitaram a realização deste trabalho.
 ]
 
 // ====================

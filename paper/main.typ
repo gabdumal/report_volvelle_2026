@@ -1,8 +1,8 @@
 // # Article. Artigo.
 // NBR 6022:2018
 
+#import "../common/data/glossary.typ": glossaries_entries
 #import "components.typ": *
-#import "data/glossary.typ": glossaries_entries
 #import "packages.typ": *
 
 
@@ -44,7 +44,7 @@
 
   // Define whether to use larger text as typographic highlight instead of uppercase.
   // Defina se deve ser utilizada uma fonte maior como destaque tipográfico em vez de caixa-alta.
-  should_use_larger_text_instead_of_uppercase_to_highlight: false,
+  should_use_larger_text_instead_of_uppercase_to_highlight: true,
 
   // Define whether to count pages and place its numbers at the headers.
   // Defina se deve contar as páginas e exibir seus números nos cabeçalhos.
@@ -62,7 +62,7 @@
 #include "content/textual/main.typ"
 
 // ### Bibliography. Referências.
-#bibliography("data/bibliography.bib")
+#bibliography("../common/data/bibliography.bib")
 
 // ### Post-textual elements. Elementos pós-textuais.
 #include "content/post_textual.typ"

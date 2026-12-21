@@ -13,10 +13,10 @@
 #let title_in_foreign_language = {
   print_title(
     title: {
-      foreign_text[Writing guide]
+      // foreign_text[Writing guide]
     },
     subtitle: {
-      foreign_text[scientific paper]
+      // foreign_text[scientific paper]
     },
   )
 }
@@ -29,14 +29,13 @@
   (
     keywords_title: "Palavras-chave",
     keywords: (
-      "modelo",
-      "artigo",
-      "ABNT",
-      "Typst",
+      "play-test",
+      "jogos de mesa",
+      "agentes inteligentes",
     ),
     title: "Resumo",
     body: [
-      Este exemplo apresenta o uso do `quati-abnt`, modelo de artigo para o Typst segundo as @nbr:pl da @abnt.
+      #lorem(50)
     ],
   )
 }
@@ -57,7 +56,6 @@
         lang: "en",
         region: "us",
       )[
-        This example presents the use of the `quati-abnt`, a paper template for Typst according to the #glossarium.gls("nbr", plural: true, display: "Brazilian Norms (NBRs)") from the #glossarium.gls("abnt", display: "Brazilian Association of Technical Norms (ABNT)").
       ]
     ],
   )
@@ -68,7 +66,7 @@
 // Inclua nessa lista todos os resumos da ordem em que eles devem aparecer.
 #let abstracts = (
   abstract_in_main_language,
-  first_abstract_in_foreign_language,
+  // first_abstract_in_foreign_language,
 )
 
 
@@ -77,7 +75,7 @@
 #include_opening(
   authors: authors,
   subtitle: subtitle,
-  title_in_foreign_language: title_in_foreign_language,
+  // title_in_foreign_language: title_in_foreign_language,
   title: title,
 )
 

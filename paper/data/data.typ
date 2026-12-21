@@ -5,13 +5,13 @@
 // Title — required.
 // Título — obrigatório.
 #let title = {
-  [Sistemas inteligentes aplicados]
+  [Volvelle]
 }
 
 // Subtitle — optional.
 // Subtítulo — opcional.
 #let subtitle = {
-  [artigo científico]
+  [play-test automatizado]
 }
 
 
@@ -20,22 +20,12 @@
 #let authors = (
   (
     first_name: [Gabriel],
-    middle_name: none,
+    middle_name: [Dutra Almeida],
     last_name: [Malosto],
     gender: "m",
     curriculum: [
       Universidade Federal de Juiz de Fora, Mestrando em Ciência da Computação, PPGCC.
       E-mail: #link("mailto:professional@gabdumal.com").
-    ],
-  ),
-  (
-    first_name: [Alice],
-    middle_name: [de Exemplo],
-    last_name: [Almeida],
-    gender: "f",
-    curriculum: [
-      Universidade de Exemplo, Mestre em Preenchimento de Espaços.
-      E-mail: #link("mailto:alice@email.com").
     ],
   ),
 )
