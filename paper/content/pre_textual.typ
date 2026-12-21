@@ -29,9 +29,9 @@
   (
     keywords_title: "Palavras-chave",
     keywords: (
-      "playtesting",
-      "jogos de mesa",
-      "agentes inteligentes",
+      glossarium.gls-short("playtesting"),
+      [#glossarium.gls-short("jogo")s de mesa],
+      glossarium.gls-short("agente_de_jogo"),
     ),
     title: "Resumo",
     body: [

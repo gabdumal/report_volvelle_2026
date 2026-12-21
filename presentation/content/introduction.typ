@@ -43,7 +43,7 @@ Um #gls("agente_de_jogo") baseado em #gls("ia") pode automatizar partidas sob co
 
 O escopo atual compreende jogos de mesa organizados em turnos e com #gls("informação_perfeita").
 
-A representação dos jogos utiliza o sistema geral Ludii, baseado em #gls("ludeme", plural: true) #cite(
+A representação dos jogos utiliza o sistema geral #get_term("ludii"), baseado em #gls("ludeme", plural: true) #cite(
   <piette:2020:ludii_ludemic_general>,
 ) #footnote[
   #cite(<piette:2020:ludii_ludemic_general>, form: "full")

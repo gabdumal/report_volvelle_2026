@@ -3,6 +3,7 @@
 // For the optional fields, you can leave them empty or comment the square brackets.
 
 #import "../components.typ": *
+#import "../packages.typ": *
 
 
 // Title — required.
@@ -15,7 +16,7 @@
 // Subtitle — optional.
 // Subtítulo — opcional.
 #let subtitle = {
-  [plataforma de apoio ao #gls("playtesting") automatizado]
+  [plataforma de apoio ao #glossarium.gls-short("playtesting") automatizado]
 }
 
 

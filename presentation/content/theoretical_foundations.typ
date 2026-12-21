@@ -74,9 +74,9 @@ Em jogos de cartas com mãos privadas, por exemplo, as regras podem ser conhecid
 
 #pagebreak()
 
-== Ludii e ludemes
+== #get_term("ludii") e ludemes
 
-O Ludii é um sistema geral de jogos que representa regras por meio de #gls(
+O #get_term("ludii") é um sistema geral de jogos que representa regras por meio de #gls(
   "ludeme",
   plural: true,
 ): conceitos reutilizáveis de alto nível.

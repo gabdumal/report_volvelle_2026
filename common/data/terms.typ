@@ -10,25 +10,8 @@
     short: [API],
   ),
   (
-    key: "software",
-    short: foreign_text[software],
-    short_capitalized: foreign_text[Software],
-    plural: foreign_text[softwares],
-    plural_capitalized: foreign_text[Softwares],
-  ),
-  (
-    key: "dataset",
-    short: foreign_text[dataset],
-    short_capitalized: foreign_text[Dataset],
-    plural: foreign_text[datasets],
-    plural_capitalized: foreign_text[Datasets],
-  ),
-  (
-    key: "benchmark",
-    short: foreign_text[benchmark],
-    short_capitalized: foreign_text[Benchmark],
-    plural: foreign_text[benchmarks],
-    plural_capitalized: foreign_text[Benchmarks],
+    key: "ludii",
+    short: [Ludii],
   ),
   (
     key: "feedback",
@@ -43,6 +26,13 @@
     short_capitalized: foreign_text[Desktop],
     plural: foreign_text[desktops],
     plural_capitalized: foreign_text[Desktops],
+  ),
+  (
+    key: "framework",
+    short: foreign_text[framework],
+    short_capitalized: foreign_text[Framework],
+    plural: foreign_text[frameworks],
+    plural_capitalized: foreign_text[Frameworks],
   ),
 )
 
