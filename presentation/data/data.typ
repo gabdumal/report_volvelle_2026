@@ -2,8 +2,12 @@
 // This file contains metadata for an article.
 // For the optional fields, you can leave them empty or comment the square brackets.
 
+#import "../components.typ": *
+
+
 // Title — required.
 // Título — obrigatório.
+
 #let title = {
   [Volvelle]
 }
@@ -11,7 +15,7 @@
 // Subtitle — optional.
 // Subtítulo — opcional.
 #let subtitle = {
-  [_play-test_ automatizado]
+  [plataforma de apoio ao #foreign_text[playtesting] automatizado]
 }
 
 

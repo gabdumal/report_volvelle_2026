@@ -5,8 +5,6 @@
 #import "data/data.typ": authors, date, subtitle, title
 #import "style/style.typ": large_leading, larger_leading, leading, small_leading, theme_color
 
-#let gls = glossarium.gls
-
 
 // ## Page. Página.
 

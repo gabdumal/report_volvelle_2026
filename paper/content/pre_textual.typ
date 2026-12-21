@@ -29,7 +29,7 @@
   (
     keywords_title: "Palavras-chave",
     keywords: (
-      "play-test",
+      "playtesting",
       "jogos de mesa",
       "agentes inteligentes",
     ),

@@ -86,7 +86,7 @@ O Ludii é um sistema geral de jogos que representa regras por meio de #gls(
 - Suporte à execução e à análise de diferentes jogos.
 
 Essa representação fundamenta a abordagem de Volvelle para organizar protótipos e configurações de jogos #cite(
-  <piette:2020:ludii_general_game_system>,
+  <piette:2020:ludii_ludemic_general>,
 ).
 
 #pagebreak()
@@ -100,7 +100,7 @@ Um #gls(
 - *Aleatório:* seleciona uma ação legal sem avaliação estratégica.
 - *Baseado em busca:* estima consequências de ações por meio de exploração do espaço de estados.
 
-O agente aleatório pode funcionar como #get_term("baseline") para comparações com agentes mais elaborados.
+O agente aleatório pode funcionar como referência para comparações com agentes mais elaborados.
 
 #pagebreak()
 
@@ -118,7 +118,7 @@ O método #gls("mcts") constrói incrementalmente uma árvore de busca e estima 
     Inclusão de um novo estado na árvore.],
 
   [*Simulação:*
-    Execução de #get_term("rollout", plural: true) a partir do novo estado.],
+    Execução de #gls("rollout", plural: true) a partir do novo estado.],
   [*Retropropagação:*
     Atualização das estatísticas dos nós visitados.],
 )
@@ -149,7 +149,7 @@ O algoritmo #gls("uct") aplica critérios de #gls("bandido_multiarmado") à sele
 
 #pagebreak()
 
-== Playtesting automatizado
+== #gls("playtesting", capitalize: true) automatizado
 
 Agentes artificiais permitem executar partidas repetidas sob configurações controladas.
 
@@ -157,9 +157,7 @@ Agentes artificiais permitem executar partidas repetidas sob configurações con
 - Variar configurações de um mesmo jogo.
 - Registrar resultados e trajetórias de jogo.
 
-A automação pode complementar o playtesting humano, mas não substitui a avaliação subjetiva da experiência dos jogadores #cite(
-  <tan:2011:automated_playtesting>,
-).
+#cite_prose(<goodman:2023:case_study_aiassisted>) mostram que agentes artificiais podem complementar o #gls("playtesting") com pessoas, mas não substituem a avaliação subjetiva da experiência dos jogadores.
 
 #pagebreak()
 
@@ -171,7 +169,7 @@ As métricas podem descrever diferentes dimensões das partidas:
 - *Agentes:* tempo de decisão e frequência de ações.
 
 #cite_prose(
-  <nelson:2011:game_metrics_without_players>,
+  <nelson:2011:game_metrics_players>,
 ) distingue métricas extraídas do próprio artefato daquelas coletadas empiricamente durante partidas.
 A análise de dados de jogos organiza a coleta e interpretação dessas evidências #cite(
   <drachen:2013:game_analytics_basics>,

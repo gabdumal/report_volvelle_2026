@@ -4,21 +4,11 @@
 
 #title_slide("Introdução") <capítulo:introdução>
 
-== Playtesting de jogos de mesa
+== #gls("playtesting", capitalize: true) de jogos de mesa
 
-O desenvolvimento de #gls(
-  "jogo_de_mesa",
-  plural: true,
-) é um processo iterativo de concepção, prototipação, avaliação e refinamento.
+O desenvolvimento de jogos de mesa é um processo iterativo de concepção, prototipação, avaliação e refinamento.
 
-O #stress(gls(
-  "playtesting",
-  link: false,
-)) permite observar como regras e interações se manifestam durante as partidas #cite(
-  <backe:2025:playtesting_best_practices>,
-) #footnote[
-  #cite(<backe:2025:playtesting_best_practices>, form: "full")
-].
+O #stress(gls("playtesting", link: false)) permite observar como regras e interações se manifestam durante as partidas.
 
 #pagebreak()
 
@@ -27,19 +17,19 @@ O #stress(gls(
 A avaliação não se limita ao resultado das partidas.
 
 - Em jogos digitais, métodos convencionais podem ser intrusivos e demandar trabalho manual #cite(
-    <tan:2011:automated_playtesting>,
+    <tan:2011:nondisruptive_practical_objective>,
   ) #footnote[
-    #cite(<tan:2011:automated_playtesting>, form: "full")
+    #cite(<tan:2011:nondisruptive_practical_objective>, form: "full")
   ].
 - Métricas podem complementar os resultados com informações extraídas do próprio jogo #cite(
-    <nelson:2011:game_metrics_without_players>,
+    <nelson:2011:game_metrics_players>,
   ) #footnote[
-    #cite(<nelson:2011:game_metrics_without_players>, form: "full")
+    #cite(<nelson:2011:game_metrics_players>, form: "full")
   ].
 
 #pagebreak()
 
-== Playtesting automatizado
+== #gls("playtesting", capitalize: true) automatizado
 
 Um #gls("agente_de_jogo") baseado em #gls("ia") pode automatizar partidas sob condições definidas.
 
@@ -51,12 +41,12 @@ Um #gls("agente_de_jogo") baseado em #gls("ia") pode automatizar partidas sob co
 
 == Delimitação
 
-O escopo atual compreende #gls("jogo_de_mesa", plural: true) organizados em turnos e com #gls("informacao_perfeita").
+O escopo atual compreende jogos de mesa organizados em turnos e com #gls("informacao_perfeita").
 
 A representação dos jogos utiliza o sistema geral Ludii, baseado em #gls("ludeme", plural: true) #cite(
-  <piette:2020:ludii_general_game_system>,
+  <piette:2020:ludii_ludemic_general>,
 ) #footnote[
-  #cite(<piette:2020:ludii_general_game_system>, form: "full")
+  #cite(<piette:2020:ludii_ludemic_general>, form: "full")
 ].
 
 #colbreak()
@@ -85,7 +75,7 @@ Jogos de #gls("informacao_imperfeita"), como jogos de cartas com mãos ocultas, 
 
 === Objetivo geral
 
-Desenvolver um ambiente computacional para automatizar o playtesting de jogos de mesa baseados em turnos e de informação perfeita, apoiando a análise dos resultados obtidos.
+Desenvolver um ambiente computacional para automatizar o #gls("playtesting") de jogos de mesa baseados em turnos e de informação perfeita, apoiando a análise dos resultados obtidos.
 
 #colbreak()
 
