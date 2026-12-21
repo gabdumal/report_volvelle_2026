@@ -49,6 +49,19 @@
 // ====================
 
 // ====================
+// ## AI usage. Uso de IA.
+
+#heading(numbering: none)[Declaração de uso de Inteligência Artificial]
+
+Durante o desenvolvimento do código, foi utilizado o ChatGPT (OpenAI, modelo GPT-6) como ferramenta de apoio à discussão de arquitetura e de implementação.
+O código foi independentemente verificado e testado.
+Na elaboração deste relatório, a ferramenta foi utilizada como apoio à busca preliminar de trabalhos relacionados, à delimitação da pesquisa e à elaboração e revisão de trechos textuais.
+As sugestões foram avaliadas pelo autor, que é responsável pelas decisões de projeto, e pela verificação de informações e referências.
+
+// ====================
+
+
+// ====================
 // ## Acknowledgments. Agradecimentos.
 // NBR 6022:2018 5.3.5
 
