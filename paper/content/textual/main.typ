@@ -656,11 +656,15 @@ Esse resultado é compatível com a função da regra de troca, que permite ao s
   "participante",
   link: false,
 ) assumir o #gls("papel_do_jogador", link: false) associado à abertura.
+De fato, essa regra tem o objetivo exato de tornar o #gls("jogo", link: false) mais justo entre os #gls(
+  "participante",
+  plural: true,
+  link: false,
+).
 Entretanto, uma única #gls("simulação", link: false) com a regra ativada não demonstra que o #gls(
   "jogo",
   link: false,
 ) seja perfeitamente justo nem permite atribuir causalmente o equilíbrio observado à troca.
-Para avaliar esse efeito seria necessário comparar execuções equivalentes com a regra ativada e desativada.
 
 == Resultados agregados do #get_term("connect_four")
 
@@ -712,43 +716,138 @@ As #gls("partida", plural: true, link: false) executadas no #get_term(
 ), que utiliza UCT para esse #gls("jogo", link: false).
 Portanto, os resultados empíricos ilustram uma distribuição favorável à primeira posição, enquanto a garantia teórica decorre da análise matemática do trabalho.
 
-== Síntese dos resultados
+= Considerações finais <seção:considerações>
 
-Os experimentos demonstraram o fluxo de trabalho disponibilizado pelo #get_term(
-  "volvelle",
-): organização de projetos e #gls(
+Este trabalho deu os primeiros passos na investigação de como apoiar autores na avaliação de diferentes #gls(
   "protótipo",
   plural: true,
+) de um mesmo #gls("jogo", link: false) de mesa por meio da configuração, execução e análise de #gls(
+  "partida",
+  plural: true,
   link: false,
-), configuração de variantes, criação e acompanhamento de #gls(
+) automatizadas com #gls("agente_de_jogo", plural: true, link: false).
+Para responder a essa questão, desenvolvemos o #get_term("volvelle"), uma aplicação #get_term(
+  "desktop",
+) que organiza projetos e seus #gls("protótipo", plural: true, link: false), permite configurar e acompanhar #gls(
   "simulação",
   plural: true,
   link: false,
-), inspeção de #gls("partida", plural: true, link: false) individuais e consulta de resultados agregados.
-O caso do #get_term(
-  "hex",
-) também evidenciou a necessidade de distinguir #gls("participante", plural: true, link: false) e #gls(
+), coordena a execução das #gls(
+  "partida",
+  plural: true,
+  link: false,
+) e disponibiliza seus resultados individuais e agregados.
+
+Os experimentos demonstraram o fluxo de trabalho oferecido pela aplicação, desde a organização de projetos e #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) até a inspeção de #gls("partida", plural: true, link: false) e a consulta dos resultados das #gls(
+  "simulação",
+  plural: true,
+  link: false,
+).
+No #get_term("hex"), o registro da ação de troca e das associações entre #gls(
+  "participante",
+  plural: true,
+  link: false,
+) e #gls(
   "papel_do_jogador",
   plural: true,
   link: false,
-) ao registrar #gls("partida", plural: true, link: false) com troca de lados.
-Os resultados dos dois #gls(
+) mostrou a utilidade de manter essas perspectivas separadas: os resultados foram próximos quando agregados por #gls(
+  "participante",
+  plural: true,
+  link: false,
+), mas apresentaram diferença maior por papel.
+No #get_term("connect_four"), a distribuição de vitórias favoreceu quem iniciou as #gls(
+  "partida",
+  plural: true,
+  link: false,
+), em concordância com a vantagem do primeiro jogador conhecida para o jogo padrão.
+Essas observações ilustram como os dados produzidos podem apoiar a análise, sem constituírem, isoladamente, uma demonstração de justiça ou de vantagem estratégica.
+
+As hipóteses foram atendidas em graus diferentes.
+A primeira previa que a organização dos #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) em projetos e a configuração explícita dos experimentos reduziriam o esforço manual necessário para repetir avaliações.
+A implementação oferece recursos para centralizar essa organização e orquestrar execuções repetidas, mas não foi realizada uma comparação com um processo manual nem foi medido o esforço necessário em cada abordagem.
+Por isso, a hipótese é apoiada pelas funcionalidades implementadas, mas não foi empiricamente confirmada.
+
+A segunda hipótese previa que os registros individuais e agregados forneceriam evidências quantitativas para apoiar a comparação entre #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+).
+Os experimentos demonstraram a produção e a consulta desses dados e sua utilidade para interpretar diferentes perspectivas de uma #gls(
+  "partida",
+  link: false,
+).
+Entretanto, como cada projeto testado continha apenas um #gls(
+  "protótipo",
+  link: false,
+), não foi realizada uma comparação direta entre #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) do mesmo #gls("jogo", link: false).
+Assim, essa hipótese também foi apoiada parcialmente, mas sua aplicação ao objetivo central ainda precisa ser avaliada em experimentos com múltiplos #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) por projeto.
+Em conjunto, o objetivo de desenvolver uma aplicação para organizar, executar e consultar experimentos foi atingido; contudo, a avaliação empírica de sua capacidade de comparar #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) permanece incompleta.
+
+Os resultados devem ser interpretados considerando as limitações dos experimentos.
+Foram avaliados apenas #gls(
   "jogo",
   plural: true,
   link: false,
-) ilustram como os dados agregados podem revelar padrões diferentes de desempenho, mas devem ser interpretados considerando as regras utilizadas e as estratégias selecionadas para cada jogo.
-
-Os testes apresentados, contudo, foram realizados em projetos distintos, cada um contendo apenas um #gls(
+) de informação perfeita e com alternância de turnos, em dois projetos e com uma única configuração de #gls(
   "protótipo",
   link: false,
-).
-Assim, eles demonstram as funcionalidades de orquestração e análise implementadas, mas ainda não avaliam diretamente a comparação entre diferentes #gls(
+) em cada um.
+Cada #gls("simulação", link: false) solicitou 500 #gls(
+  "partida",
+  plural: true,
+  link: false,
+), mas não foram realizadas repetições independentes das mesmas condições nem uma análise estatística de incerteza.
+Além disso, o rótulo #foreign_text["Ludii AI"] selecionou estratégias diferentes para os jogos --- MC-GRAVE para #get_term(
+  "hex",
+) e UCT para #get_term(
+  "connect_four",
+) ---, de modo que os resultados não devem ser interpretados como uma comparação de desempenho entre algoritmos.
+As execuções também não controlaram explicitamente a semente aleatória, o que limita a reprodução exata dos resultados.
+Por fim, as simulações não avaliam aspectos subjetivos da experiência de jogo, e não foi conduzido um estudo com autores de jogos para medir usabilidade ou redução do esforço manual.
+
+Como trabalhos futuros, é necessário executar experimentos com dois ou mais #gls(
   "protótipo",
   plural: true,
   link: false,
-) de um mesmo projeto, que constitui o objetivo central do #get_term(
-  "volvelle",
+) de um mesmo projeto, mantendo condições comparáveis para analisar diretamente as diferenças entre eles.
+No caso do #get_term(
+  "hex",
+), também será importante comparar simulações equivalentes com a regra de troca ativada e desativada, para investigar sua contribuição para a distribuição dos resultados entre os #gls(
+  "participante",
+  plural: true,
+  link: false,
 ).
-
-
-= Considerações finais <seção:considerações>
+Além disso, será importante repetir as #gls(
+  "simulação",
+  plural: true,
+  link: false,
+) sob condições controladas, registrar e permitir configurar sementes aleatórias, explicitar os limites computacionais das estratégias e incorporar análises estatísticas aos resultados agregados.
+Contudo, essa proposta se torna difícil de aplicar, dado que exigiria modificar o código-fonte do #get_term(
+  "ludii",
+), o que viola a sua licença.
+Outra frente consiste em ampliar o domínio de jogos suportados, incluindo jogos com informação imperfeita e modelos de movimentação simultânea, que não fazem parte da implementação avaliada.
+Por fim, estudos com autores de jogos podem investigar a usabilidade da aplicação, a contribuição dos dados para decisões de projeto e a forma como o #gls(
+  "playtesting",
+  link: false,
+) automatizado pode complementar sessões com pessoas.

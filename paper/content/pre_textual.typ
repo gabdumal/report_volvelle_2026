@@ -30,7 +30,7 @@
     keywords_title: "Palavras-chave",
     keywords: (
       glossarium.gls-short("playtesting"),
-      [#glossarium.gls-short("jogo")s de mesa],
+      [#glossarium.gls-plural("jogo") de mesa],
       glossarium.gls-short("agente_de_jogo"),
     ),
     title: "Resumo",
