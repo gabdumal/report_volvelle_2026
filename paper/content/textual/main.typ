@@ -201,7 +201,10 @@ O escopo deste trabalho compreende #gls("jogo", plural: true, link: false) de me
 
 #cite_prose(
   <mernik:2005:when_how_develop>,
-) discutem como uma #gls("dsl") pode oferecer construções mais expressivas e adequadas aos conceitos de um domínio.
+) discutem como uma #gls(
+  "dsl",
+  first: true,
+) pode oferecer construções mais expressivas e adequadas aos conceitos de um domínio.
 //
 No caso dos #gls(
   "jogo",
@@ -413,7 +416,7 @@ No exemplo do #get_term(
 ), essas opções incluem o tamanho do tabuleiro, a regra de troca e a condição de término, como mostram as @figura:interface_descricao_prototipo e @figura:interface_prototipo_variantes.
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
@@ -423,7 +426,7 @@ No exemplo do #get_term(
 ]
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
@@ -448,7 +451,7 @@ A tela da variante reúne as #gls("simulação", plural: true, link: false) cria
 ) solicitadas, como mostra a @figura:lista_simulacoes.
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
@@ -476,7 +479,7 @@ A @figura:progresso_simulacao apresenta o acompanhamento de uma execução concl
 ).
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
@@ -542,7 +545,7 @@ A @figura:inspecao_partida_hex apresenta o quinto resultado da #gls(
 ).
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #subpar.super(
@@ -630,7 +633,7 @@ Na perspectiva dos #gls(
 ) médios de 1,44 e 1,56.
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
@@ -684,7 +687,7 @@ Como não há troca de #gls("papel_do_jogador", plural: true, link: false) nessa
 ) coincidem com aqueles por #gls("papel_do_jogador", link: false).
 
 #describe_figure(
-  // placement: auto,
+  placement: auto,
   sticky: true,
 )[
   #figure(
