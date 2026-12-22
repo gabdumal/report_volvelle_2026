@@ -14,25 +14,33 @@
     short: [Ludii],
   ),
   (
+    key: "volvelle",
+    short: [Volvelle],
+  ),
+  (
+    key: "ranking",
+    short: foreign_text[ranking],
+    plural: foreign_text[rankings],
+  ),
+  (
     key: "feedback",
     short: foreign_text[feedback],
-    short_capitalized: foreign_text[Feedback],
-    plural: foreign_text[feedbacks],
-    plural_capitalized: foreign_text[Feedbacks],
   ),
   (
     key: "desktop",
     short: foreign_text[desktop],
-    short_capitalized: foreign_text[Desktop],
-    plural: foreign_text[desktops],
-    plural_capitalized: foreign_text[Desktops],
   ),
   (
     key: "framework",
     short: foreign_text[framework],
-    short_capitalized: foreign_text[Framework],
-    plural: foreign_text[frameworks],
-    plural_capitalized: foreign_text[Frameworks],
+  ),
+  (
+    key: "hex",
+    short: foreign_text[Hex],
+  ),
+  (
+    key: "connect_four",
+    short: foreign_text[Connect Four],
   ),
 )
 

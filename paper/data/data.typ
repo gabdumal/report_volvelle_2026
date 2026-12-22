@@ -10,7 +10,7 @@
 // Título — obrigatório.
 
 #let title = {
-  [Volvelle]
+  get_term("volvelle")
 }
 
 // Subtitle — optional.
