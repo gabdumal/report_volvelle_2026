@@ -212,6 +212,107 @@ Dessa forma, o autor descreve seus #gls(
 ) em arquivos do tipo `.lud`.
 Então, eles são submetidos ao mesmo mecanismo de execução da biblioteca, o que facilita manter a comparabilidade, e evita reimplementar toda a lógica a cada comparação.
 
+Um projeto reúne #gls("protótipo", plural: true, link: false) de um mesmo #gls("jogo", link: false) em desenvolvimento.
+Cada um armazena metadados próprios e sua descrição #get_term("ludii").
+Essa organização permite manter versões distintas do projeto sob um mesmo contexto de desenvolvimento.
+Um #gls(
+  "protótipo",
+  plural: true,
+  link: false,
+) também pode declarar opções de regras alternativas --- como tabuleiros maiores para jogar com mais #gls(
+  "participante",
+  plural: true,
+  link: false,
+) ---, as quais são salvas como variantes.
+
+== Configuração e execução de #glossarium.gls-plural("simulação")
+
+O usuário seleciona uma variante na qual deseja realizar o #gls("playtesting").
+Então, configura essa #gls(
+  "simulação",
+) com a quantidade de #gls(
+  "partida",
+  plural: true,
+  link: false,
+) solicitadas e com os #gls(
+  "agente_de_jogo",
+  plural: true,
+) que atuarão como cada #gls("participante", link: false), além de outros limites opcionais.
+
+O Volvelle distingue os conceitos de #gls("participante", link: false) e de #gls("papel_do_jogador").
+Isso é necessário porque alguns #gls(
+  "jogo",
+  plural: true,
+  link: false,
+) implementam regras que alteram o #gls(
+  "participante",
+  link: false,
+) que controla determinado papel --- como o Hex, em que o segundo jogador pode aceitar a abertura da partida, ou trocar o controle das peças com o oponente.
+
+A aplicação foi implementada como um sistema #get_term("desktop") com Tauri, React e TypeScript.
+A camada em Rust concentra as regras de domínio, a persistência em SQLite, o agendamento das #gls(
+  "simulação",
+  plural: true,
+  link: false,
+) e a supervisão do processo de execução.
+Um processo auxiliar em Kotlin/JVM integra o #get_term("ludii") e executa uma #gls(
+  "partida",
+  link: false,
+) individual por solicitação.
+
+As #gls(
+  "simulação",
+  plural: true,
+  link: false,
+) são organizadas em uma fila global, sendo uma processada por vez.
+Dentro da #gls("simulação", link: false) ativa, #gls(
+  "partida",
+  plural: true,
+  link: false,
+) independentes podem ser executadas concorrentemente conforme o limite configurado para a máquina.
+O usuário pode pausar e cancelar a execução, o que ocorre de forma cooperativa com o #get_term(
+  "ludii",
+), de forma a preservar os registros já executados.
+
+== Dados registrados e comparação entre #glossarium.gls-short("protótipo")s
+
+Para cada #gls("partida", link: false), o sistema armazena:
+//
+a quantidade de vitórias e os rankings para ambos os #gls(
+  "papel_do_jogador",
+  plural: true,
+  link: false,
+) e os #gls("participante", plural: true, link: false);;
+//
+os mapeamentos entre essas entidades; e
+//
+o tempo total gasto por cada #gls(
+  "participante",
+  link: false,
+) para selecionar suas #gls("jogada", plural: true, link: false).
+//
+O histórico das #gls(
+  "jogada",
+  plural: true,
+) também é preservado em formato serializado, sendo derivadas as quantidades de #gls("turno", plural: true) e de #gls(
+  "ação",
+  plural: true,
+).
+
+No nível agregado da #gls(
+  "simulação",
+  link: false,
+), esses registros analisar a quantidade de vitórias, e primeiros lugares por #gls(
+  "participante",
+  link: false,
+) e por #gls(
+  "papel_do_jogador",
+  link: false,
+), além de seus rankings médios, e da duração média de uma #gls("partida", link: false) em segundos e em #gls(
+  "turno",
+  plural: true,
+  link: false,
+).
 
 
 = Resultados <seção:resultados>
