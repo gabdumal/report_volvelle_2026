@@ -1,25 +1,24 @@
 // # Pre-textual elements. Elementos pré-textuais.
 // NBR 6022:2018 5.1
 
-#import "../data/data.typ": authors, subtitle, title
+#import "../data/data.typ": authors, main_title, subtitle
 #import "../components.typ": *
 #import "../packages.typ": (
   glossarium, quati-abnt.article.components.include_abstracts, quati-abnt.article.components.include_opening,
-  quati-abnt.common.components.print_title,
 )
 
 
-// ## Title in foreign language. Título em língua estrangeira.
-#let title_in_foreign_language = {
-  print_title(
-    title: {
+// ## Titles in foreign language. Títulos em línguas estrangeiras.
+#let titles_in_foreign_languages = (
+  (
+    main_title: {
       foreign_text[Volvelle]
     },
     subtitle: {
       foreign_text[A Platform for supporting Automated Playtesting]
     },
-  )
-}
+  ),
+)
 
 
 // ## Abstract. Resumo.
@@ -86,7 +85,7 @@
   )
 }
 
-// ### Abstract in foreign language. Resumo em língua estrangeira.
+// ### Abstracts in foreign languages. Resumos em línguas estrangeiras.
 #let first_abstract_in_foreign_language = {
   (
     keywords_title: "Keywords",
@@ -95,7 +94,6 @@
       "tabletop games",
       "game prototypes",
       "game-playing agents",
-      "experiment orchestration",
     ),
     title: "Abstract",
     body: [
@@ -128,9 +126,11 @@
 
 #include_opening(
   authors: authors,
-  subtitle: subtitle,
-  title_in_foreign_language: title_in_foreign_language,
-  title: title,
+  title_in_main_language: (
+    main_title: main_title,
+    subtitle: subtitle,
+  ),
+  titles_in_foreign_languages: titles_in_foreign_languages,
 )
 
 #include_abstracts(abstracts: abstracts)

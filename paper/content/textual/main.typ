@@ -166,7 +166,7 @@ O método compreendeu a delimitação do domínio de #gls(
   link: false,
 ).
 
-== Representação de #glossarium.gls-plural("jogo") e delimitação do domínio
+== Representação de jogos e delimitação do domínio
 
 A terminologia adotada para descrever os #gls(
   "jogo",
@@ -250,7 +250,7 @@ Um #gls(
   link: false,
 ) ---, as quais são salvas como variantes.
 
-== Configuração e execução de #glossarium.gls-plural("simulação")
+== Configuração e execução de simulações
 
 O usuário seleciona uma variante na qual deseja realizar o #gls("playtesting").
 Então, configura essa #gls(
@@ -304,7 +304,7 @@ O usuário pode pausar e cancelar a execução, o que ocorre de forma cooperativ
   "ludii",
 ), de forma a preservar os registros já executados.
 
-== Dados registrados e comparação entre #glossarium.gls-plural("protótipo")
+== Dados registrados e comparação entre protótipos
 
 Para cada #gls("partida", link: false), o sistema armazena:
 //
@@ -366,7 +366,7 @@ Ademais, por meio dela, foram realizados experimentos preliminares, que visam a 
   "hex",
 ) e #get_term("connect_four") e analisá-los conforme suas características conhecidas na literatura.
 
-== Interface de organização dos projetos e #glossarium.gls-plural("protótipo")
+== Interface de organização dos projetos e protótipos
 
 A interface inicial apresenta os projetos cadastrados e permite acessar os #gls(
   "protótipo",
@@ -437,7 +437,7 @@ No exemplo do #get_term(
   ) <figura:interface_prototipo_variantes>
 ]
 
-== Configuração e acompanhamento das #glossarium.gls-plural("simulação")
+== Configuração e acompanhamento das simulações
 
 A partir de uma variante, o usuário cria uma #gls("simulação", link: false), informa a quantidade de #gls(
   "partida",
@@ -524,7 +524,7 @@ Assim, os resultados apresentados foram produzidos por estratégias diferentes, 
   "ludii",
 ) para cada #gls("jogo", link: false).
 
-== Inspeção de #glossarium.gls-plural("partida") individuais
+== Inspeção de partidas individuais
 
 Além dos resultados agregados, o #get_term(
   "volvelle",

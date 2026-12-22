@@ -6,17 +6,17 @@
 #import "../packages.typ": *
 
 
-// Title — required.
-// Título — obrigatório.
+// Main title — required.
+// Título principal — obrigatório.
 
-#let title = {
+#let main_title = {
   get_term("volvelle")
 }
 
 // Subtitle — optional.
 // Subtítulo — opcional.
 #let subtitle = {
-  [plataforma de apoio ao #glossarium.gls-short("playtesting") automatizado]
+  [plataforma de apoio ao #foreign_text[playtesting] automatizado]
 }
 
 
